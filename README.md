@@ -2,6 +2,8 @@
 
 An Arduino sketch that measures how far something bends and which way it is tilted. It combines a flex sensor with an MPU6050 motion sensor.
 
+**Status:** the drift correction and timing were rewritten in December 2026 and tested in a simulated board. The test on real hardware is still to come. The earlier sketch is in the commit history.
+
 ## What it does
 
 - Measures bend from 0 to 90 degrees with a flex sensor
